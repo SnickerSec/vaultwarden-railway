@@ -1,4 +1,4 @@
-FROM vaultwarden/server:1.37.5
+FROM vaultwarden/server:1.38.0
 
 EXPOSE 80
 
